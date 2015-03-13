@@ -13,6 +13,12 @@ It recognizes a line of a text if the font of the text is known precisely.
    * Can guess a size of white margins
    * Can filter extra spaces using information about font geometry
 
+##Screenshots 
 
+![Screenshot 1](https://raw.githubusercontent.com/vadym-kl/char-structure-recognition-lab/master/binaries/Screenshot-Samples-Library.jpg)
 
+![Screenshot 2](https://raw.githubusercontent.com/vadym-kl/char-structure-recognition-lab/master/binaries/Screenshot-main.jpg)
 
+## Contributors 
+
+This project was created in collaboration with Rostislav Gamaliia 
